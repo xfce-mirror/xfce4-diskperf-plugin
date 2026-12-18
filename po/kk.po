@@ -40,15 +40,15 @@ msgstr "Жаңарту аралығы (с) "
 
 #: panel-plugin/config_gui.c:129
 msgid "Label"
-msgstr "Белгі"
+msgstr "Жапсырма"
 
 #: panel-plugin/config_gui.c:132
 msgid "Tick to display label"
-msgstr "Белгіні көрсету үшін шертіңіз"
+msgstr "Жапсырманы көрсету үшін құсбелгіні қойыңыз"
 
 #: panel-plugin/config_gui.c:137
 msgid "Input the label, then press <Enter>"
-msgstr "Белгіні енгізіңіз, содан кейін <Enter> пернесін басыңыз"
+msgstr "Жапсырманы енгізіп, <Enter> пернесін басыңыз"
 
 #: panel-plugin/config_gui.c:139
 msgid "hda1"
@@ -92,7 +92,7 @@ msgstr "Оқу/Жазу деректерін біріктіру"
 
 #: panel-plugin/config_gui.c:197
 msgid "Combine Read/Write data into one single monitor?"
-msgstr "Оқу/Жазу деректерін бір мониторға біріктіру керек пе?"
+msgstr "Оқу және жазу деректерін бір мониторда біріктіру"
 
 #: panel-plugin/config_gui.c:205
 msgid "Bar color "
@@ -121,7 +121,7 @@ msgstr "Оқу-Жазу"
 
 #: panel-plugin/config_gui.c:252
 msgid "\"Read\" monitor first"
-msgstr "Алдымен \"Оқу\" мониторы"
+msgstr "Алдымен «Оқу» мониторы"
 
 #: panel-plugin/config_gui.c:256
 msgid "Write-Read"
@@ -129,7 +129,7 @@ msgstr "Жазу-Оқу"
 
 #: panel-plugin/config_gui.c:259
 msgid "\"Write\" monitor first"
-msgstr "Алдымен \"Жазу\" мониторы"
+msgstr "Алдымен «Жазу» мониторы"
 
 #: panel-plugin/main.c:181
 #, c-format
@@ -192,7 +192,7 @@ msgstr "%s: Белгісіз қате\n\nБұл монитор жұмыс іст
 msgid ""
 "Diskperf monitor displays instantaneous disk I/O transfer rates and busy "
 "times"
-msgstr "Diskperf мониторы дискінің лездік Е/Ш тасымалдау жылдамдықтары мен бос емес уақыттарын көрсетеді"
+msgstr "Diskperf мониторы дискінің ағымдағы Е/Ш жылдамдығы мен бос емес уақытын көрсетеді"
 
 #: panel-plugin/main.c:897 panel-plugin/diskperf.desktop.in:5
 msgid "Disk Performance Monitor"
